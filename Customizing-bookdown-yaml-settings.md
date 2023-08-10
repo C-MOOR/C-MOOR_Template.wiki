@@ -22,7 +22,7 @@ Source:
 
 ### css
 
-OTTR requires the css to be specified in `_output.yml`, not `index.Rmd`.  If a book needs custom css, they will need to modify `_output.yml` and then decide how to deal with receiving updated from C-MOOR_Template
+OTTR requires the css to be specified in `_output.yml`, not `index.Rmd`.  If a book needs custom css, they will need to modify `_output.yml` and then decide how to deal with receiving updates from C-MOOR_Template
 
 - Could unsubscribe from updates to _output.yml by setting up a separate group in C-MOOR_Template `sync.yml`.  The repo would not receive changes if there are updates to the C-MOOR logo, header image, etc.
 - Could continue to receive updates, and just make sure to add back their css to _output.yml before merging each sync PR.  Annoying, but I think we won't be sending out updates very frequently, so hopefully not too much of a burden?
