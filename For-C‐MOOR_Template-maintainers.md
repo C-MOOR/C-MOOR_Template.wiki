@@ -17,3 +17,8 @@ Files:
 
 - Where possible, make a subdirectory for C-MOOR_Template files (e.g. `assets/C-MOOR_Template/`) so that the subdirectory can be synced as a whole but repos are free to put their own content into the main directory (e.g. `assets`) however they want
 - Sometimes this is not possible (see [OTTR expectations](https://github.com/C-MOOR/C-MOOR_Template/wiki/OTTR-expectations)).  In this case, sync individual files rather than the directory as a whole (e.g. `assets/style.css`, not `assets/`)
+
+Settings:
+
+- Where possible, put settings we want to keep synced (e.g. displaying the C-MOOR logo at the top of the table of contents) in `_output.yml`, which will be synced.  Put settings that are more like suggested defaults in `index.Rmd`, which is not synced.
+- Sometimes this is not possible (see [OTTR expectations](https://github.com/C-MOOR/C-MOOR_Template/wiki/OTTR-expectations)).  This will need to be addressed on a case-by-case basis
