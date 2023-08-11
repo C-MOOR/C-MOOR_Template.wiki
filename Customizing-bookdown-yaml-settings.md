@@ -38,4 +38,4 @@ The `split_by` option lets you set whether to split the rendered output into sep
 
 For C-MOOR_Template we default to `split_by: section`, but this can be changed in `index.Rmd`.
 
-Splitting by section helps prevent content chapters from getting overwhelmingly long.  For shorter chapters that are better suited to stay on a single page, skip H2 headers and just use H3s to prevent the chapter from being split up.  This works well when you have a mix of long content chapters (use H2s), and short assignment chapters (use H3s).
+Splitting by section helps prevent content chapters from getting overwhelmingly long.  For shorter chapters that are better suited to stay on a single page, skip H2 headers and just use H3s to prevent the chapter from being split up.  This works well when you have a mix of long content chapters (use H2s), and short assignment chapters (use H3s).  C-MOOR modules should generally use this structure to maintain consistency and reusability.
