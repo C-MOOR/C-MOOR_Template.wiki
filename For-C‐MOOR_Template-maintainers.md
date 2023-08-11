@@ -13,12 +13,12 @@ There is also a "Test Sync Files" action which lets you send out a sync to a sin
 
 We want to try to make it easy for repos to do their own thing without getting clobbered by updates from C-MOOR_Template.
 
-Files:
+### Files:
 
 - Where possible, make a subdirectory for C-MOOR_Template files (e.g. `assets/C-MOOR_Template/`) so that the subdirectory can be synced as a whole but repos are free to put their own content into the main directory (e.g. `assets`) however they want
 - Sometimes this is not possible (see [OTTR expectations](https://github.com/C-MOOR/C-MOOR_Template/wiki/OTTR-expectations)).  In this case, sync individual files rather than the directory as a whole (e.g. `assets/style.css`, not `assets/`)
 
-Settings:
+### Settings:
 
 - Where possible, put settings we want to keep synced (e.g. displaying the C-MOOR logo at the top of the table of contents) in `_output.yml`, which will be synced.  Put settings that are more like suggested defaults in `index.Rmd`, which is not synced.
 - Sometimes this is not possible (see [OTTR expectations](https://github.com/C-MOOR/C-MOOR_Template/wiki/OTTR-expectations)).  This will need to be addressed on a case-by-case basis
