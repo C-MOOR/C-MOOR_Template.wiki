@@ -22,7 +22,7 @@ Source:
 
 ### Exceptions
 
-### css
+#### css
 
 OTTR requires the css to be specified in `_output.yml`, not `index.Rmd`.  If a repo needs custom css, they will need to modify `_output.yml` and then decide how to deal with receiving updates from C-MOOR_Template
 
