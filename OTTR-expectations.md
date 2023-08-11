@@ -6,4 +6,4 @@ Files:
 
 Settings:
 
-- css must be set in `_output.yml` (not `index.Rmd`), or OTTR's tocless render breaks
+- css must be set in `_output.yml` (not `index.Rmd`), or OTTR's tocless render breaks, or OTTR's tocless render breaks
