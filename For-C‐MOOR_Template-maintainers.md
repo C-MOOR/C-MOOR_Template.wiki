@@ -11,7 +11,7 @@ There is also a "Test Sync Files" action which lets you send out a sync to a sin
 
 ## Organization
 
-We want to try to make it easy for repos to do their own thing without getting clobbered by updates from C-MOOR_Template.
+We want to try to make it easy for repos to do their own thing without getting clobbered by updates from C-MOOR_Template, while still keeping a consistent look and feel across repos as well as keeping their OTTR actions up-to-date.
 
 ### Files:
 
