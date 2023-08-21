@@ -1,4 +1,4 @@
-## Where to edit settings
+## bookdown yaml settings
 
 The yaml settings for bookdown are split between two files:
 
@@ -30,12 +30,16 @@ OTTR requires the css to be specified in `_output.yml`, not `index.Rmd`.  If a r
 - Could continue to receive updates, and just make sure to add back their css to _output.yml before merging each sync PR.  Annoying, but I think we won't be sending out updates very frequently, so hopefully not too much of a burden?
 - Depending what the css changes are, could instead consider adding them to C-MOOR_Template instead, which would make it available to all repos based on C-MOOR_Template
 
-## Notes on default settings
+### Notes on default settings
 
-### `split_by`
+#### `split_by`
 
 The `split_by` option lets you set whether to split the rendered output into separate pages at each H1 header (`split_by: chapter`) or at each H2 header (`split_by: section`)
 
 For C-MOOR_Template we default to `split_by: section`, but this can be changed in `index.Rmd`.
 
 Splitting by section helps prevent content chapters from getting overwhelmingly long.  For shorter chapters that are better suited to stay on a single page, skip H2 headers and just use H3s to prevent the chapter from being split up.  This works well when you have a mix of long content chapters (use H2s), and short assignment chapters (use H3s).  C-MOOR modules should generally use this structure to maintain consistency and reusability.
+
+## Footer
+
+To make edits to the footer that is displayed on all pages, you can edit `footer.html` (located in the root directory)
