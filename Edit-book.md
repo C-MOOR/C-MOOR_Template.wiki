@@ -15,6 +15,7 @@ If that all sounds like gibberish to you, no worries!  The instructions in below
 *Note:* If you need to add a new chapter, see additional instructions on how to set up your new chapter [here](https://github.com/C-MOOR/C-MOOR_Template/wiki/Add-chapter).  Otherwise, follow the instructions below to edit existing chapters.
 
 ## File organization
+*WIP*
 
 ## Edit a file
 
