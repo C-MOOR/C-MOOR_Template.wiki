@@ -1,6 +1,7 @@
 ## Edit an existing C-MOOR book
 
 - [Edit book](https://github.com/C-MOOR/C-MOOR_Template/wiki/Edit-book)
+- [Add chapter](https://github.com/C-MOOR/C-MOOR_Template/wiki/Add-chapter)
 
 ## Create a new book
 
