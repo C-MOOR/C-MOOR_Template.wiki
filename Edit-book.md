@@ -36,7 +36,7 @@ A pull request (usually abbreviated “PR”) is a bit like “track changes” 
 
 You can see instructions on how to open a PR at [ottrproject.org](https://www.ottrproject.org/writing_content.html#Open_a_pull_request)
 
-It is totally fine (and even encouraged!) to open a PR that you’re still in the middle of working on.  Setting up a PR will render a preview of the book with your changes, which can be helpful to you as you write and also lets you easily share your changes with others so they can offer feedback.
+It is totally fine (and even encouraged!) to open a PR for a branch that you’re still in the middle of working on.  Setting up a PR will render a preview of the book with your changes, which can be helpful to you as you write and also lets you easily share your changes with others so they can offer feedback.
 
 (FYI, work-in-progress PRs may or may not be welcome in other GitHub repositories; some repos prefer you to wait until your edits are complete and ready for review before opening a PR.  But for C-MOOR books, go for it!)
 
@@ -87,9 +87,9 @@ Add any new words on new lines.  We usually keep the list in alphabetical order 
 
 If it’s a small edit, (e.g. typos, formatting, updating links, small wording changes) or an edit that’s time-sensitive, you can skip review.
 
-Otherwise, alert people to review your changes.  Because the PR generates a preview, it’s easy to share with people even if they aren’t familiar with GitHub - you can link them directly to the first page of the preview.
+Otherwise, alert people to review your changes.  Because the PR generates a preview, it’s easy to share with people even if they aren’t comfortable with GitHub - you can link them directly to the first page of the preview.
 
-GitHub provides features to “request review” from someone, and if they review your work on GitHub they can comment on individual lines and make suggestions that you can accept/reject with the click of a button.  These features can be accessed from the PR page (upper right).  This is convenient if everyone is comfortable with GitHub, but is definitely not required.  Use whatever platform(s) you and your reviewer are comfortable with and active on to let people know it’s ready for review and collect any feedback.
+GitHub provides features to “request review” from someone, and if they review your work through GitHub they can comment on individual lines and make suggestions that you can accept/reject with the click of a button.  These features can be accessed from the PR page (upper right).  This is convenient if everyone is comfortable with GitHub, but is definitely not required.  Use whatever platform(s) you and your reviewers are comfortable with and active on to let people know it’s ready for review and collect any feedback.
 
 ## Merge into `main`
 
