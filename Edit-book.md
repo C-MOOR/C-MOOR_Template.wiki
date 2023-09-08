@@ -42,6 +42,8 @@ It is totally fine (and even encouraged!) to open a PR that you’re still in th
 
 Once you open a PR, you should see some “GitHub Actions” running towards the bottom of the PR page.  These will generate a preview of the book, and will add a comment to your PR with a  link to the preview.  Note that, for technical reasons, the preview looks slightly different (mainly the menu bar and table of contents) than the main book - this is fine.  The contents of the book chapters should render the same in the preview as they will in the main book.
 
+### Troubleshooting
+
 Occasionally the preview will fail - usually because of a typo somewhere, e.g.
 - Mistakes in R code in the book
 - Missing quotes/commas, or incorrect indentation in a configuration file (e.g. _bookdown.yml)
