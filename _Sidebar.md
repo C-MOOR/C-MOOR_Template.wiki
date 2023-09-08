@@ -6,3 +6,5 @@
 - [Customization](https://github.com/C-MOOR/C-MOOR_Template/wiki/Customizations)
 
 ## For C-MOOR_Template Maintainers
+
+- [File Sync and Organization](https://github.com/C-MOOR/C-MOOR_Template/wiki/File-Sync-and-Organization)
