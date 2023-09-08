@@ -51,3 +51,24 @@ Occasionally the preview will fail - usually because of a typo somewhere, e.g.
 
 If you have any technical difficulties, you can reach out to the C-MOOR team for help troubleshooting.
 
+## Continue editing
+
+Your PR is connected to your *branch*, not to any specific file or change you’ve made.  Once you’ve opened a PR, you can continue to make edits, and the preview will automatically update to reflect your new changes.  You just need to **make sure your edits all happen in the branch associated with your PR**.
+
+To make additional edits:
+1. Navigate back to the top level of the repository, and make sure you are in the correct branch using the dropdown menu in the upper left.
+1. You can double check which branch you are in by looking at the url - you should see your branch name in the url.
+1. Find the file you want to edit.  Click on it to view it, then click the pencil icon in the upper right to edit it.
+1. Make your edtis, then click commit changes (upper right, green button), and choose “Commit directly to the <your-branch-name> branch”.
+1. Go back to your PR, and you should see that the rendering, spell-check etc. actions are being rerun.  After a couple of minutes the preview should be updated with your latest edits.
+
+While working on your PR, don’t worry too much about “what should be in a commit”.  Commits capture and summarize the history of your changes as you make them, in all their messy glory :).
+
+### Commit messages
+
+Commit messages should be informative and short - they’re there to give an at-a-glance story about the changes being made. 
+- Some examples might be “add section on FlyBase IDs”, “add photo of fruit fly”, “rewrite FlyBase intro”.
+- Work can be split across multiple commits, e.g. “start section on fruit fly life cycle”, “work on fruit fly life cycle”, “more work on fruit fly life cycle”, “finish drafting fruit fly life cycle”.
+- It’s fine to have little commits, e.g. “fix header format”, “update link”, or “typos”.
+
+When working on a C-MOOR book, we recommend committing early and often, so that you can see your changes in the preview.
