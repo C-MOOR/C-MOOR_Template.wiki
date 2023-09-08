@@ -57,6 +57,7 @@ Your PR is connected to your *branch*, not to any specific file or change you’
 
 To make additional edits:
 1. Navigate back to the top level of the repository, and make sure you are in the correct branch using the dropdown menu in the upper left.
+    1. ![image](https://github.com/C-MOOR/C-MOOR_Template/assets/13210811/897ed2c0-a90d-4994-ab57-413cb81b146b)
     1. You can double check which branch you are in by looking at the url - you should see your branch name in the url.  For example, if you are on a branch named `add-database-pubmed`, the the url will look like this:
 `https://github.com/C-MOOR/module-model-org-db/tree/add-database-pubmed`
 1. Find the file you want to edit.  Click on it to view it, then click the pencil icon in the upper right to edit it.
