@@ -28,3 +28,24 @@ While working on your edits, you will want to create a “branch”, which gives
 
 A good branch name gives a brief description of the goal of the changes, e.g.  `revise-FlyBase-chapter`.  (If you forget to change the branch name and end up with `username-patch-1`, that’s okay too.)
 
+## Open a PR
+
+Once your branch exists, you can open a **pull request** so you can preview the changes to the book.
+
+A pull request (usually abbreviated “PR”) is a bit like “track changes” in Microsoft Word, or “suggesting” mode in Google Docs.  It shows a comparison of *your entire branch* (all the changes you’ve made in all files) with the main branch, so that you and your team can review the changes.
+
+You can see instructions on how to open a PR at [ottrproject.org](https://www.ottrproject.org/writing_content.html#Open_a_pull_request)
+
+It is totally fine (and even encouraged!) to open a PR that you’re still in the middle of working on.  Setting up a PR will render a preview of the book with your changes, which can be helpful to you as you write and also lets you easily share your changes with others so they can offer feedback.
+
+(FYI, work-in-progress PRs may or may not be welcome in other GitHub repositories; some repos prefer you to wait until your edits are complete and ready for review before opening a PR.  But for C-MOOR books, go for it!)
+
+Once you open a PR, you should see some “GitHub Actions” running towards the bottom of the PR page.  These will generate a preview of the book, and will add a comment to your PR with a  link to the preview.  Note that, for technical reasons, the preview looks slightly different (mainly the menu bar and table of contents) than the main book - this is fine.  The contents of the book chapters should render the same in the preview as they will in the main book.
+
+Occasionally the preview will fail - usually because of a typo somewhere, e.g.
+- Mistakes in R code in the book
+- Missing quotes/commas, or incorrect indentation in a configuration file (e.g. _bookdown.yml)
+- Forgetting to make your Google Slides public, if your book is pulling images from a Google Slide deck
+
+If you have any technical difficulties, you can reach out to the C-MOOR team for help troubleshooting.
+
