@@ -74,3 +74,12 @@ Commit messages should be informative and short - they’re there to give an at-
 - It’s fine to have little commits, e.g. “fix header format”, “update link”, or “typos”.
 
 When working on a C-MOOR book, we recommend committing early and often, so that you can see your changes in the preview.
+
+## Update spellcheck
+
+If you’ve added new content, you may need to update the spellcheck dictionary with any new biology/science words.
+
+The spellcheck action has a file that contains a list of words that should be permitted (similar to “Add to dictionary” in Microsoft Word).  This file can be found at `resources/dictionary.txt`.
+
+Add any new words on new lines.  We usually keep the list in alphabetical order to keep things organized, but the computer doesn’t care what order the words are in as long as they are each on their own line.
+
