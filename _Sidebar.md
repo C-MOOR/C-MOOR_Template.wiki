@@ -8,3 +8,4 @@
 ## For C-MOOR_Template Maintainers
 
 - [File Sync and Organization](https://github.com/C-MOOR/C-MOOR_Template/wiki/File-Sync-and-Organization)
+- [OTTR notes](https://github.com/C-MOOR/C-MOOR_Template/wiki/OTTR-notes)
