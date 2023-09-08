@@ -1,5 +1,5 @@
-**Test**
+### Edit an existing C-MOOR book
 
-### heading
+### Create a new book
 
-text
+### For C-MOOR_Template Maintainers
