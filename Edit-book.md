@@ -83,10 +83,21 @@ The spellcheck action has a file that contains a list of words that should be pe
 
 Add any new words on new lines.  We usually keep the list in alphabetical order to keep things organized, but the computer doesn’t care what order the words are in as long as they are each on their own line.
 
-### Request Review
+## Request Review
 
 If it’s a small edit, (e.g. typos, formatting, updating links, small wording changes) or an edit that’s time-sensitive, you can skip review.
 
 Otherwise, alert people to review your changes.  Because the PR generates a preview, it’s easy to share with people even if they aren’t familiar with GitHub - you can link them directly to the first page of the preview.
 
 GitHub provides features to “request review” from someone, and if they review your work on GitHub they can comment on individual lines and make suggestions that you can accept/reject with the click of a button.  These features can be accessed from the PR page (upper right).  This is convenient if everyone is comfortable with GitHub, but is definitely not required.  Use whatever platform(s) you and your reviewer are comfortable with and active on to let people know it’s ready for review and collect any feedback.
+
+## Merge into `main`
+
+Finally, you’re ready to get your changes onto the live website!
+
+After all the ceremony of setting up your PR, merging is quite easy.  Just scroll down to the bottom of your PR and click “merge”.  Wait a few minutes for the site to rerender, then double check the live site to make sure your changes went through.
+
+If there are any problems, you can open a new PR to fix them.  And feel free to bother the C-MOOR team if you have any technical difficulties.
+
+TADA! You have updated the book.
+
