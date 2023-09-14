@@ -24,7 +24,7 @@ Once you’ve identified the file(s) you want to edit,
 1. Make any changes you want to make at this time.  (If you intend to make several changes, it’s fine to do only a subset of them right now.  You will have the opportunity to make additional changes later).
 1. Click commit changes (upper right, green button), and choose “Create a new branch”.
 
-While working on your edits, you will want to create a “branch”, which gives you a separate copy of the book where you can work without modifying the live website.  Once you’re happy with the updates, you will “merge” them into the `main` branch, and they will then be automatically added to the live website.
+While working on your edits, you will want to create a “branch”, which creates a separate copy of the book where you can work without modifying the live website.  Once you’re happy with the updates, you will “merge” them into the `main` branch, and they will then be automatically added to the live website.
 
 A good branch name gives a brief description of the goal of the changes, e.g.  `revise-FlyBase-chapter`.  (If you forget to change the branch name and end up with `username-patch-1`, that’s okay too.)
 
