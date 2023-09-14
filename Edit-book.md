@@ -28,7 +28,9 @@ While working on your edits, you will want to create a “branch”, which creat
 
 A good branch name gives a brief description of the goal of the changes, e.g.  `revise-FlyBase-chapter`.  (If you forget to change the branch name and end up with `username-patch-1`, that’s okay too.)
 
-**Note:** If you don't have permission to edit the book, it won't let you create a branch and may offer instead create a "fork" (an independent copy of the book owned by you rather than C-MOOR).  If this happens, stop here and ask to be added to the book.  If you're not sure whether you're in a fork or a branch, you can can tell the difference by looking at who owns the repo - if the repo name and url say `C-MOOR/book-name` then you're good; if they say `your-username/book-name` then you need to be added to the original repo and then try again.
+**Note:** If you don't have permission to edit the book, it won't let you create a branch and may offer instead create a "fork" (an independent copy of the book owned by you rather than C-MOOR).  If this happens, stop here and ask to be added to the book.
+
+If you're not sure whether you're in a fork or a branch, you can can tell the difference by looking at who owns the repo - if the repo name and url say `C-MOOR/book-name` then you're good; if they say `your-username/book-name` then you need to be added to the original repo and then try again.
 
 ## Open a PR
 
