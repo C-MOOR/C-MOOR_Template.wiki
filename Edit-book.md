@@ -93,7 +93,7 @@ If it’s a small edit, (e.g. typos, formatting, updating links, small wording c
 
 Otherwise, alert people to review your changes.  Because the PR generates a preview, it’s easy to share with people even if they aren’t comfortable with GitHub - you can link them directly to the first page of the preview.
 
-GitHub provides features to “request review” from someone, and if they review your work through GitHub they can comment on individual lines and make suggestions that you can accept/reject with the click of a button.  These features can be accessed from the PR page (upper right).  This is convenient if everyone is comfortable with GitHub, but is definitely not required.  Use whatever platform(s) you and your reviewers are comfortable with and active on to let people know it’s ready for review and collect any feedback.
+GitHub provides features to “request review” from someone, and if they review your work through GitHub they can comment on individual lines and make suggestions that you can accept/reject with the click of a button (similar to "Track Changes" in Microsoft Word or "Suggestions" in Google Docs).  These features can be accessed from the PR page (upper right).  This is convenient if everyone is comfortable with GitHub, but is definitely not required.  Use whatever platform(s) you and your reviewers are comfortable with and active on to let people know it’s ready for review and collect any feedback.
 
 ## Merge into `main`
 
