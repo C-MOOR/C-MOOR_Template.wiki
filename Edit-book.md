@@ -14,8 +14,19 @@ If that all sounds like gibberish to you, no worries!  The instructions in below
 
 **Note:** If you need to add a new chapter, see additional instructions on how to set up your new chapter [here](https://github.com/C-MOOR/C-MOOR_Template/wiki/Add-chapter).  Otherwise, follow the instructions below to edit existing chapters.
 
+
 ## File organization
-*WIP*
+
+You can see a list of all the files used in the book by looking at the [`_bookdown.yml` file](https://github.com/C-MOOR/module-model-org-db/blob/main/_bookdown.yml).
+
+They are listed in the order they appear in the book.
+
+For technical reasons most book chapters are made up of two (or more) .Rmd files
+A numbered file (e.g. `02a-prelab_model_organisms.Rmd`) which only contains the chapter title
+One or more files that contain the contents of the chapter  (e.g. `​​model_org_Drosophila.Rmd` or `database_FlyBase.Rmd`).  These are usually the files you want to edit (unless you want to change the chapter title).
+
+So, if you want to edit one of the existing book chapters, first look in `_bookdown.yml` to figure out the name of the file you need to edit, and then you can find that file in the root directory of the repository and make any changes you need.
+
 
 ## Edit a file
 
@@ -31,6 +42,7 @@ A good branch name gives a brief description of the goal of the changes, e.g.  `
 **Note:** If you don't have permission to edit the book, it won't let you create a branch and may offer instead create a "fork" (an independent copy of the book owned by you rather than C-MOOR).  If this happens, stop here and ask to be added to the book.
 
 If you're not sure whether you're in a fork or a branch, you can can tell the difference by looking at who owns the repo - if the repo name and url say `C-MOOR/book-name` then you're good; if they say `your-username/book-name` then you need to be added to the original repo and then try again.
+
 
 ## Open a PR
 
@@ -54,6 +66,7 @@ Occasionally the preview will fail - usually because of a typo somewhere, e.g.
 - Forgetting to make your Google Slides public, if your book is pulling images from a Google Slide deck
 
 If you have any technical difficulties, you can reach out to the C-MOOR team for help troubleshooting.
+
 
 ## Continue editing
 
@@ -79,6 +92,7 @@ Commit messages should be informative and short - they’re there to give an at-
 
 When working on a C-MOOR book, we recommend committing early and often, so that you can see your changes in the preview.
 
+
 ## Update spellcheck
 
 If you’ve added new content, you may need to update the spellcheck dictionary with any new biology/science words.
@@ -87,6 +101,7 @@ The spellcheck action has a file that contains a list of words that should be pe
 
 Add any new words on new lines.  We usually keep the list in alphabetical order to keep things organized, but the computer doesn’t care what order the words are in as long as they are each on their own line.
 
+
 ## Request Review
 
 If it’s a small edit, (e.g. typos, formatting, updating links, small wording changes) or an edit that’s time-sensitive, you can skip review.
@@ -94,6 +109,7 @@ If it’s a small edit, (e.g. typos, formatting, updating links, small wording c
 Otherwise, alert people to review your changes.  Because the PR generates a preview, it’s easy to share with people even if they aren’t comfortable with GitHub - you can link them directly to the first page of the preview.
 
 GitHub provides features to “request review” from someone, and if they review your work through GitHub they can comment on individual lines and make suggestions that you can accept/reject with the click of a button (similar to "Track Changes" in Microsoft Word or "Suggestions" in Google Docs).  These features can be accessed from the PR page (upper right).  This is convenient if everyone is comfortable with GitHub, but is definitely not required.  Use whatever platform(s) you and your reviewers are comfortable with and active on to let people know it’s ready for review and collect any feedback.
+
 
 ## Merge into `main`
 
