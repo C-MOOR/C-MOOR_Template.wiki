@@ -21,7 +21,7 @@ You can see a list of all the files used in the book by looking at the [`_bookdo
 
 They are listed in the order they appear in the book.
 
-For technical reasons most book chapters are made up of two (or more) .Rmd files
+For technical reasons most book chapters are made up of two (or more) .Rmd files:
 
 1. A numbered file (e.g. `02a-prelab_model_organisms.Rmd`) which only contains the chapter title
 1. One or more files that contain the contents of the chapter  (e.g. `​​model_org_Drosophila.Rmd` or `database_FlyBase.Rmd`).  These are usually the files you want to edit (unless you want to change the chapter title).
