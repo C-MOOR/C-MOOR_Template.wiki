@@ -1,6 +1,6 @@
 ## Overview
 
-You can edit any of the chapters of a C-MOOR book by editing the corresponding .Rmd file in the book's GitHub repository (e.g. https://github.com/C-MOOR/module-model-org-db).  To do this, you will need a GitHub account, and will need to be added to the books "repository" so that you have permission to edit it.  Generally, you will:
+You can edit any of the chapters of a C-MOOR book by editing the corresponding .Rmd file in the book's GitHub repository (e.g. https://github.com/C-MOOR/module-model-org-db).  To do this, you will need a GitHub account, and will need to be added to the book's "repository" so that you have permission to edit it.  Generally, you will:
 1. Make any changes you want, using a new branch
 1. Open a PR
 1. Preview your changes, and continue to work until it’s ready
