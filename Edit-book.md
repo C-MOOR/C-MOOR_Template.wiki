@@ -17,7 +17,7 @@ If that all sounds like gibberish to you, no worries!  The instructions in below
 
 ## File organization
 
-You can see a list of all the files used in the book by looking at the [`_bookdown.yml` file](https://github.com/C-MOOR/module-model-org-db/blob/main/_bookdown.yml).
+You can see a list of all the files used in the book by looking at the file named `_bookdown.yml`.
 
 They are listed in the order they appear in the book.
 
