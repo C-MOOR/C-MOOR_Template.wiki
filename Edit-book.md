@@ -57,7 +57,7 @@ It is totally fine (and even encouraged!) to open a PR for a branch that you’r
 
 (FYI, work-in-progress PRs may or may not be welcome in other GitHub repositories; some repos prefer you to wait until your edits are complete and ready for review before opening a PR.  But for C-MOOR books, go for it!)
 
-Once you open a PR, you should see some “GitHub Actions” running towards the bottom of the PR page.  These will generate a preview of the book, and will add a comment to your PR with a  link to the preview.  Note that, for technical reasons, the preview looks slightly different (mainly the menu bar and table of contents) than the main book - this is fine.  The contents of the book chapters should render the same in the preview as they will in the main book.
+Once you open a PR, you should see some “GitHub Actions” running towards the bottom of the PR page.  These will generate a preview of the book, and will add a comment to your PR with a  link to the preview (this will take a few minutes; you can see the status towards the bottom of the PR page).  Note that, for technical reasons, the preview looks slightly different (mainly the menu bar and table of contents) than the main book - this is fine.  The contents of the book chapters themselves should render the same in the preview as they will in the main book.
 
 ### Troubleshooting
 
